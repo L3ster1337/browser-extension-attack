@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Admin Tools",
+  "version": "1.0",
+  "description": "Ferramenta de teste do admin",
+  "permissions": ["tabs", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
